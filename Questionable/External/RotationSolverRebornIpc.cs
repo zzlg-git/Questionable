@@ -12,7 +12,7 @@ internal sealed class RotationSolverRebornIpc(
     ILogger<RotationSolverRebornIpc> logger,
     IFramework framework) : Ipc
 {
-    public override string InternalName => "RotationSolverReborn";
+    public override string InternalName => "RotationSolver";
     public override Version? GetVersion() => IPCSubscriber.Version(InternalName);
     public override bool IsReady() => IpcInvoke.SafeFunc(() =>
         {
